@@ -18,7 +18,7 @@ Survivor phone --Wi-Fi--> ESP32 node --LoRa mesh--> Gateway --> FastAPI --WebSoc
 | 1 | Deployment Planner | Shubham | `backend/deployment/` |
 | 2 | Drone Deployment (simulation first) | Sanyam | `drone/` |
 | 3 | Adaptive Mesh Network | Shubham | `backend/node/`, `backend/routing/`, `backend/gateway/`, `backend/simulation/` |
-| 4 | Backend + Rescue Dashboard | Sarniha | `backend/` (API), `frontend/rescue-dashboard/` |
+| 4 | Backend + Rescue Dashboard | Sarniha,Palak | `backend/` (API), `frontend/rescue-dashboard/` |
 | 5 | Passive Wi-Fi Search Assistance | Aman | `backend/search/` |
 | - | Hardware node (ESP32, LoRa, GPS, OLED) | Sanyam | `hardware/` |
 | - | PPT / Presentation | Palak | `docs/` |
